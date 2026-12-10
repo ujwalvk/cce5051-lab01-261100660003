@@ -19,38 +19,40 @@ How to fill this in
 
 **`git log --oneline` after step 1:**
 
+```text
 39e3d5a (HEAD -> main, origin/main, origin/HEAD) docs(summary): add step 1
 d3b2ccc chore:ignore env files
 89193e7 feat(events): add the open source sprint
 78a2263 fix(events): correct the hackathon title
 9d26c45 Initial commit
-
+```
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
-git diff:
-- Shows the differences between the working directory and the staging area.
-- Displays changes that have not yet been staged using git add.
-git diff --staged:
-- Shows the differences between the staging area and the last commit (HEAD).
-- Displays changes that have been staged using git add but not yet committed.
+| Command | What it compares |
+|---|---|
+| `git diff` | Compares the working directory with the staging area. It shows changes that have not yet been staged using `git add`. |
+| `git diff --staged` | Compares the staging area with the last commit (`HEAD`). It shows changes that have been staged but not yet committed. |
+
+---
+
 ## Step 2 · A commit hook the whole team shares
 
-**What the hook did with each message** (write *accepted* or *refused*, and the reason it printed):
+**What the hook did with each message:**
 
 | Message | Result |
 |---|---|
-| `added new event` | TODO |
-| `Feat: add an event` | TODO |
-| `feat(events): add a long list of every single event that the cloud club is planning for this term` | TODO |
-| `fix(events): sort events by day` | TODO |
+| `added new event` | **Refused** – Does not follow the required commit message format. |
+| `Feat: add an event` | **Refused** – Commit type must be lowercase. |
+| `feat(events): add a long list of every single event that the cloud club is planning for this term` | **Refused** – Subject exceeds the 72-character limit. |
+| `fix(events): sort events by day` | **Accepted** – Follows the required commit message format. |
 
 **`git ls-files -s .githooks`:**
 
 ```text
-TODO
+100755 e1e99d3ea25f3f8434216868d116e6870f97dfbc 0       .githooks/commit-msg
+100755 2ad641e26e77b20a649455db5cb4717afbd69cfb 0       .githooks/pre-commit
 ```
-
 **In your own words: why does a teammate who clones your repository not get your hooks automatically, and what one command do they need to run?**
-TODO
+Git does not automatically enable hooks when someone clones a repository, even though the hook files are present in the repository. Each teammate must configure Git to use the shared hooks directory. They need to run `git config core.hooksPath .githooks` once after cloning.
 
 ## Step 3 · A teammate pushes first
 
