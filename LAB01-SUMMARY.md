@@ -27,8 +27,8 @@ d3b2ccc chore:ignore env files
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
 git diff:
-Shows the differences between the working directory and the staging area.
-Displays changes that have not yet been staged using git add.
+- Shows the differences between the working directory and the staging area.
+- Displays changes that have not yet been staged using git add.
 git diff --staged:
 - Shows the differences between the staging area and the last commit (HEAD).
 - Displays changes that have been staged using git add but not yet committed.
