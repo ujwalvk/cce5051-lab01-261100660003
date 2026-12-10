@@ -8,10 +8,10 @@ How to fill this in
 - Commit this file as you go, with a message such as: docs(summary): add step 2
 -->
 
-- **Name:** TODO
-- **ID:** TODO
-- **Repository:** TODO  <!-- https://github.com/<your-username>/cce5051-lab01-<your-id> -->
-- **Git version:** TODO  <!-- output of: git --version -->
+- **Name:** Ujwal
+- **ID:** 261100660003
+- **Repository:** https://github.com/ujwalvk/cce5051-lab01-261100660003<!-- https://github.com/<your-username>/cce5051-lab01-<your-id> -->
+- **Git version:**  2.50.1.windows.1<!-- output of: git --version -->
 
 ---
 
